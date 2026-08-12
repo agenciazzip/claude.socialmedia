@@ -1,0 +1,374 @@
+/* ============================================================================
+   Pauta Diária — Design System
+   Tokens e estilos extraídos do Brandbook v1.0 (Agência ZZIP, 2026).
+   Contraste dominante: azul + preto sobre branco, ar editorial limpo.
+   ========================================================================== */
+
+/* --- Fontes (Roboto) ------------------------------------------------------ */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/roboto-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/roboto-latin-ext-400-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/roboto-latin-500-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/roboto-latin-ext-500-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/roboto-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/roboto-latin-ext-700-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* --- Design tokens -------------------------------------------------------- */
+:root {
+  /* Cor */
+  --pd-blue: #125adb;          /* Azul Pauta — links, tags, CTAs, destaques */
+  --pd-blue-hover: #0f4eb7;    /* Hover / ativo */
+  --pd-blue-soft: #e7eefc;     /* Fundo suave derivado do azul (tags soft) */
+  --pd-navy: #0d1b3e;          /* Navy editorial — superfícies escuras / PRO */
+  --pd-navy-2: #10254f;        /* Navy de apoio (gradiente de banners) */
+
+  --pd-text: #000000;          /* Texto principal */
+  --pd-text-secondary: #404040;/* Texto secundário */
+  --pd-text-support: #757575;  /* Apoio · legendas */
+  --pd-on-dark: #ffffff;       /* Texto sobre fundo escuro */
+  --pd-on-dark-muted: #c3ccdd; /* Texto secundário sobre fundo escuro */
+
+  --pd-white: #ffffff;
+  --pd-bg: #ffffff;            /* Fundo padrão */
+  --pd-bg-soft: #f5f5f5;       /* Fundo suave / seções */
+  --pd-border: #ebebeb;        /* Bordas */
+
+  /* Tipografia */
+  --pd-font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --pd-weight-regular: 400;
+  --pd-weight-medium: 500;
+  --pd-weight-bold: 700;
+
+  --pd-font-hero: 44px;        --pd-line-hero: 48px;
+  --pd-font-h1: 32px;          --pd-line-h1: 40px;
+  --pd-font-h3: 24px;          --pd-line-h3: 32px;
+  --pd-font-body-lg: 18px;     --pd-line-body-lg: 32px;
+  --pd-font-body: 16px;        --pd-line-body: 24px;
+  --pd-font-caption: 14px;     --pd-line-caption: 20px;
+  --pd-font-tag: 12px;         --pd-line-tag: 16px;
+
+  /* Espaçamento (px) — 6 · 12 · 18 · 24 · 32 · 48 */
+  --pd-space-xs: 6px;
+  --pd-space-sm: 12px;
+  --pd-space-md: 18px;
+  --pd-space-lg: 24px;
+  --pd-space-xl: 32px;
+  --pd-space-2xl: 48px;
+
+  /* Raios */
+  --pd-radius-button: 5px;
+  --pd-radius-tag: 999px;
+  --pd-radius-card: 0px;       /* Editorial — cantos retos, estilo jornal */
+
+  /* Layout */
+  --pd-container: 1200px;      /* Largura máx. do container */
+  --pd-reading: 720px;         /* Coluna de leitura */
+
+  /* Sombras — mínimas */
+  --pd-shadow-min: 0 1px 3px rgba(13, 27, 62, 0.08);
+}
+
+/* ============================================================================
+   Button — .pd-btn
+   ========================================================================== */
+.pd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--pd-space-xs);
+  font-family: var(--pd-font-family);
+  font-weight: var(--pd-weight-medium);
+  font-size: var(--pd-font-body);
+  line-height: 1;
+  padding: var(--pd-space-sm) var(--pd-space-lg);
+  border-radius: var(--pd-radius-button);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.pd-btn:focus-visible {
+  outline: 2px solid var(--pd-blue);
+  outline-offset: 2px;
+}
+.pd-btn--sm {
+  font-size: var(--pd-font-caption);
+  padding: var(--pd-space-xs) var(--pd-space-sm);
+}
+.pd-btn--block { width: 100%; }
+
+.pd-btn--primary {
+  background-color: var(--pd-blue);
+  color: var(--pd-white);
+}
+.pd-btn--primary:hover { background-color: var(--pd-blue-hover); }
+
+.pd-btn--secondary {
+  background-color: var(--pd-white);
+  color: var(--pd-blue);
+  border-color: var(--pd-blue);
+}
+.pd-btn--secondary:hover {
+  background-color: var(--pd-blue-soft);
+  border-color: var(--pd-blue-hover);
+  color: var(--pd-blue-hover);
+}
+
+/* Sobre fundos escuros (banners, PRO) */
+.pd-btn--inverted {
+  background-color: var(--pd-white);
+  color: var(--pd-navy);
+}
+.pd-btn--inverted:hover { background-color: var(--pd-blue-soft); }
+
+.pd-btn:disabled,
+.pd-btn[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ============================================================================
+   EditorialTag — .pd-tag
+   ========================================================================== */
+.pd-tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--pd-font-family);
+  font-weight: var(--pd-weight-bold);
+  font-size: var(--pd-font-tag);
+  line-height: var(--pd-line-tag);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px var(--pd-space-sm);
+  border-radius: var(--pd-radius-tag);
+  white-space: nowrap;
+}
+.pd-tag--soft {
+  background-color: var(--pd-blue-soft);
+  color: var(--pd-blue);
+}
+.pd-tag--solid {
+  background-color: var(--pd-blue);
+  color: var(--pd-white);
+}
+.pd-tag--pro {
+  background-color: var(--pd-navy);
+  color: var(--pd-white);
+  letter-spacing: 0.08em;
+}
+
+/* ============================================================================
+   Avatar — .pd-avatar
+   ========================================================================== */
+.pd-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--pd-navy);
+  color: var(--pd-white);
+  font-family: var(--pd-font-family);
+  font-weight: var(--pd-weight-bold);
+  font-size: var(--pd-font-caption);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+  user-select: none;
+}
+.pd-avatar--sm { width: 28px; height: 28px; font-size: 11px; }
+.pd-avatar--lg { width: 56px; height: 56px; font-size: 18px; }
+.pd-avatar__img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ============================================================================
+   ArticleCard — .pd-card  (editorial, cantos retos)
+   ========================================================================== */
+.pd-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--pd-bg);
+  border: 1px solid var(--pd-border);
+  border-radius: var(--pd-radius-card);
+  overflow: hidden;
+  font-family: var(--pd-font-family);
+  color: var(--pd-text);
+  max-width: 380px;
+}
+.pd-card--flat { border: none; }
+.pd-card__media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background-color: var(--pd-bg-soft);
+}
+.pd-card__media--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--pd-text-support);
+  font-size: var(--pd-font-caption);
+}
+.pd-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pd-space-sm);
+  padding: var(--pd-space-lg);
+}
+.pd-card__title {
+  margin: 0;
+  font-size: var(--pd-font-h3);
+  line-height: var(--pd-line-h3);
+  font-weight: var(--pd-weight-bold);
+  color: var(--pd-text);
+}
+.pd-card--sm .pd-card__title {
+  font-size: var(--pd-font-body-lg);
+  line-height: 26px;
+}
+.pd-card__excerpt {
+  margin: 0;
+  font-size: var(--pd-font-body);
+  line-height: var(--pd-line-body);
+  font-weight: var(--pd-weight-regular);
+  color: var(--pd-text-secondary);
+}
+.pd-card__footer {
+  display: flex;
+  align-items: center;
+  gap: var(--pd-space-sm);
+  margin-top: var(--pd-space-xs);
+}
+.pd-card__byline {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.pd-card__author {
+  font-size: var(--pd-font-caption);
+  line-height: 1.2;
+  font-weight: var(--pd-weight-medium);
+  color: var(--pd-text);
+}
+.pd-card__meta {
+  font-size: var(--pd-font-caption);
+  line-height: 1.2;
+  color: var(--pd-text-support);
+}
+
+/* ============================================================================
+   Header — .pd-header
+   ========================================================================== */
+.pd-header {
+  width: 100%;
+  background-color: var(--pd-bg);
+  border-bottom: 1px solid var(--pd-border);
+  font-family: var(--pd-font-family);
+}
+.pd-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--pd-space-xl);
+  max-width: var(--pd-container);
+  margin: 0 auto;
+  padding: var(--pd-space-md) var(--pd-space-lg);
+}
+.pd-header__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--pd-space-lg);
+  flex: 1;
+  overflow: hidden;
+}
+.pd-header__link {
+  font-size: var(--pd-font-caption);
+  line-height: 1;
+  font-weight: var(--pd-weight-medium);
+  color: var(--pd-text-secondary);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+.pd-header__link:hover { color: var(--pd-text); }
+.pd-header__link--active { color: var(--pd-blue); }
+.pd-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--pd-space-sm);
+  margin-left: auto;
+}
+
+/* ============================================================================
+   Logo — .pd-logo
+   ========================================================================== */
+.pd-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--pd-space-sm);
+  font-family: var(--pd-font-family);
+  line-height: 1;
+  text-decoration: none;
+}
+.pd-logo__mark { display: block; flex-shrink: 0; }
+.pd-logo__word {
+  font-weight: var(--pd-weight-bold);
+  font-size: 20px;
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  color: var(--pd-navy);
+}
+.pd-logo--negative .pd-logo__word { color: var(--pd-on-dark); }
+
+/* ============================================================================
+   Utilitário — superfície escura para prévias de peças "negativas"
+   ========================================================================== */
+.pd-surface-dark {
+  background-color: var(--pd-navy);
+  color: var(--pd-on-dark);
+}

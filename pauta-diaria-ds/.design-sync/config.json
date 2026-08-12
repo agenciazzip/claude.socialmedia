@@ -1,0 +1,8 @@
+{
+  "pkg": "@pauta-diaria/design-system",
+  "globalName": "PautaDiaria",
+  "shape": "package",
+  "buildCmd": "node build.mjs",
+  "cssEntry": "src/styles/pauta-diaria.css",
+  "readmeHeader": ".design-sync/conventions.md"
+}
